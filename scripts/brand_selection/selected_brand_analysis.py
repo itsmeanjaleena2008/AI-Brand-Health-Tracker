@@ -2,7 +2,7 @@
 import pandas as pd
 from pathlib import Path
 
-folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\dataset")
+folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\data\dataset")
 
 files = ["1.csv", "2.csv", "3.csv", "4.csv", "5.csv", "7.csv"]
 

@@ -2,7 +2,7 @@
 import pandas as pd
 from pathlib import Path
 
-project = Path(r"C:\Users\HP\Downloads\Clinique_Project")
+project = folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\data\dataset")
 
 reviews = pd.read_csv(
     project / "selected_brand_data" / "selected_six_brands.csv",

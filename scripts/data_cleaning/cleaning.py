@@ -4,7 +4,7 @@ from pathlib import Path
 import pandas as pd
 
 # Location of your seven CSV files
-folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\dataset")
+folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\data\dataset")
 
 csv_files = sorted(folder.glob("*.csv"))
 

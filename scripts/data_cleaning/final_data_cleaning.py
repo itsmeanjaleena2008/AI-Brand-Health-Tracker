@@ -4,7 +4,7 @@ import re
 from pathlib import Path
 
 # Project location
-project = Path(r"C:\Users\HP\Downloads\Clinique_Project")
+project =folder = Path(r"C:\Users\HP\Downloads\Clinique_Project\data\dataset")
 
 # Input and output locations
 input_file = (
