@@ -5,12 +5,13 @@ This project analyses customer reviews of Clinique and five competing skincare b
 
 ## Brands Selected
 1.Focal Brand: Clinique
+
 2.Competitor Brands
- Kiehl's Since 1851
- Murad
- Origins
- Shiseido
- Estée Lauder
+- Kiehl's Since 1851
+- Murad
+- Origins
+- Shiseido
+- Estée Lauder
 
 ## Project Objectives
 - Analyse customer reviews of six skincare brands.
