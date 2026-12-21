@@ -4,18 +4,21 @@
 This project analyses customer reviews of Clinique and five competing skincare brands to understand customer opinions and sentiment.
 
 ## Brands Selected
-1. Clinique
-2. Kiehl's Since 1851
-3. Murad
-4. Origins
-5. Shiseido
-6. Estée Lauder
+1.Focal Brand: Clinique
+2.Competitor Brands
+ Kiehl's Since 1851
+ Murad
+ Origins
+ Shiseido
+ Estée Lauder
 
 ## Project Objectives
 - Analyse customer reviews of six skincare brands.
 - Identify positive, neutral and negative customer sentiments.
 - Compare customer opinions across the selected brands.
 - Visualise sentiment-analysis results using graphs and charts.
+- Prepare a interactive dashboard.
+- Prepare a strategic report containing 3-5 solutions.
 
 ## Tools and Technologies
 - Python
@@ -35,9 +38,10 @@ This project analyses customer reviews of Clinique and five competing skincare b
 6. Sentiment analysis
 7. Brand comparison
 8. Data visualisation
+9. Advanced NLP Analysis
 
 ## Project Status
-Data collection, brand selection, filtering and initial cleaning have been completed. Sentiment analysis is the next stage.
+Data collection, brand selection, filtering and initial cleaning have been completed. Sentiment analysis has been done and uploaded
 
 ## Author
 BSAC Winter Lab Project
