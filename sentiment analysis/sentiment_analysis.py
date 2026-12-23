@@ -1,45 +1,66 @@
 
 import pandas as pd
 from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
-df = pd.read_csv("final_cleaned_reviews.csv", low_memory=False
-    low_memory=False)
+from pathlib import Path
 
-# 2. Create the VADER analyser
+# Find the project folder
+BASE_DIR = Path(__file__).resolve().parent.parent
+
+# File locations
+INPUT_FILE = BASE_DIR / "cleaned_data" / "final_cleaned_reviews.csv"
+OUTPUT_FILE = Path(__file__).resolve().parent / "sentiment_analysis_results.csv"
+
+# Load dataset
+print("Loading dataset...")
+df = pd.read_csv(INPUT_FILE, low_memory=False)
+
+print("Dataset loaded successfully!")
+print("Total reviews:", len(df))
+
+# Check required columns
+required_columns = ["brand_name", "review_text"]
+
+for column in required_columns:
+    if column not in df.columns:
+        raise ValueError(f"Missing column: {column}")
+
+# Initialise VADER
 analyzer = SentimentIntensityAnalyzer()
 
-# 3. Calculate sentiment scores
+# Analyse sentiment
 def analyse_sentiment(review):
     if pd.isna(review) or str(review).strip() == "":
-        return pd.Series([0, "Neutral"])
+        return pd.Series([0.0, "Neutral"])
 
-    scores = analyzer.polarity_scores(str(review))
-    compound = scores["compound"]
+    score = analyzer.polarity_scores(str(review))["compound"]
 
-    if compound >= 0.05:
+    if score >= 0.05:
         sentiment = "Positive"
-    elif compound <= -0.05:
+    elif score <= -0.05:
         sentiment = "Negative"
     else:
         sentiment = "Neutral"
 
-    return pd.Series([compound, sentiment])
+    return pd.Series([score, sentiment])
 
-# 4. Apply sentiment analysis
+print("Analysing reviews...")
+
 df[["sentiment_score", "sentiment"]] = df["review_text"].apply(
     analyse_sentiment
 )
 
-# 5. Display sentiment counts
-print("\nOverall Sentiment Distribution:")
+# Display results
+print("\nOverall sentiment:")
 print(df["sentiment"].value_counts())
 
-# 6. Compare sentiment across brands
-print("\nSentiment by Brand:")
+print("\nBrand-wise sentiment:")
 print(pd.crosstab(df["brand_name"], df["sentiment"]))
 
-# 7. Save the results
-df.to_csv("sentiment_analysis_results.csv", index=False)
+# Save results
+df.to_csv(OUTPUT_FILE, index=False)
 
-print("\nSentiment analysis completed successfully!")
-print("Results saved as sentiment_analysis_results.csv")
+print("\nVADER analysis completed successfully!")
+print("Results saved at:", OUTPUT_FILE)
+
+
 

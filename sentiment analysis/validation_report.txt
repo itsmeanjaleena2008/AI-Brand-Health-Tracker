@@ -1,0 +1,13 @@
+VADER SENTIMENT VALIDATION REPORT
+Valid reviews: 200
+Accuracy: 81.50%
+
+Sentiment  Precision  Recall  F1-score
+ Positive     0.8370  0.9747    0.9006
+ Negative     0.6667  0.3333    0.4444
+  Neutral     0.4286  0.1250    0.1935
+
+Macro averages:
+Precision: 0.6441
+Recall: 0.4777
+F1-score: 0.5129
