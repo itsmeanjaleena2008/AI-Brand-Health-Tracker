@@ -40,9 +40,9 @@ This project analyses customer reviews of Clinique and five competing skincare b
 7. Brand comparison
 8. Data visualisation
 9. Advanced NLP Analysis
+10. Final project report and documentation.
 
 ## Project Status
-Data collection, brand selection, filtering and initial cleaning have been completed. Sentiment analysis has been done and uploaded
+Data collection, brand selection, filtering and initial cleaning have been completed. Sentiment analysis, sentiment visualization and validation has been done and uploaded. Dashboard development is underprogress.
 
-## Author
-BSAC Winter Lab Project
+
